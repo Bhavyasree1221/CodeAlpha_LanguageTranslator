@@ -1,0 +1,6 @@
+{
+  "name": "LinguaFlow – AI Language Translator",
+  "description": "An AI-powered language translation web application supporting instant translation across 21 global and Indian languages with smart detection, text-to-speech, and local translation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
